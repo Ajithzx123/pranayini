@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "371011894841",
+    "project_id": "pranayini-web",
+    "storage_bucket": "pranayini-web.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371011894841:android:5e7886b69d4bdb469517e8",
+        "android_client_info": {
+          "package_name": "com.app.pranayini"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "371011894841-60d11jpunsr63bg4s9nke4j14hk60svm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.pranayini",
+            "certificate_hash": "4261297125883930ab2f1f54a56e4b78292e96cd"
+          }
+        },
+        {
+          "client_id": "371011894841-fsa18uo6b56nkj9s6at3081n3muejsoq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.pranayini",
+            "certificate_hash": "52ed6c7cc6aabd20208f88672775f82b2adaa727"
+          }
+        },
+        {
+          "client_id": "371011894841-5n9uvpfpbvlrqt67a30tgc940q36k27u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzLzdZgpBFjAWE5W1OUSaTINYlssTqCkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "371011894841-5n9uvpfpbvlrqt67a30tgc940q36k27u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
